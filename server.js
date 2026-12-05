@@ -75,7 +75,7 @@ app.post("/api/book-now", async (req, res) => {
 if (!process.env.VERCEL) {
   const PORT = process.env.PORT || 5000;
   app.listen(PORT, () => {
-    console.log(`🚀 Server running on port ${PORT}`);
+    console.log(`🚀 Server running on the port ${PORT}`);
   });
 }
 
